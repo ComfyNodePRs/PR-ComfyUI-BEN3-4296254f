@@ -1,0 +1,15 @@
+[project]
+name = "ben3"
+description = "Background Erase Network"
+version = "1.0.0"
+license = {file = "LICENSE"}
+
+[project.urls]
+Repository = "https://github.com/smthemex/ComfyUI-BEN3"
+#  Used by Comfy Registry https://registry.comfy.org
+
+[tool.comfy]
+PublisherId = "smthemex"
+DisplayName = "ComfyUI-BEN3"
+Icon = ""
+includes = []
